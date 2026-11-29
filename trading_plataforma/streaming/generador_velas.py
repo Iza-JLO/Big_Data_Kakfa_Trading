@@ -2,6 +2,11 @@ from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 from pyspark.sql.types import *
 
+import os
+
+os.environ["HADOOP_HOME"] = r"C:\hadoop"
+os.environ["PATH"] += r";C:\hadoop\bin"
+
 # Configuración de Spark
 spark = SparkSession.builder \
     .appName("GeneradorVelas") \

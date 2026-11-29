@@ -1,0 +1,11 @@
+# --- Conexion con Interactive Brokers (Productor y Ejecutor) ---
+ibapi==9.81.1.post1
+
+# --- Mensajeria Apache Kafka (Productor, Algoritmo y Ejecutor) ---
+kafka-python-ng==2.2.3
+
+# --- Procesamiento en tiempo real (Integrante 1: Generador de velas) ---
+pyspark==3.5.3
+
+# --- Gestion de variables de entorno ---
+python-dotenv==1.0.1
